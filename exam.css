@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    direction: rtl;
+}
+body{
+    background-color: #262626;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.inputBox{
+    position: relative;
+    width: 250px;
+}
+.inputBox input{
+    background-color: #262626;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.25);
+    outline: none;
+    padding: 10px;
+    border-radius: 5px;
+    width: 100%;
+}
+.inputBox span{
+    position: absolute;
+    right: 0;
+    font-size: 16px;
+    padding: 10px;
+    color:  rgba(255,255,255,0.25);
+    transition: 0.5s;
+    pointer-events: none;
+}
+.inputBox input:focus ~ span{
+    color: aqua;
+    background-color: #262626;
+    padding: 0 10px;
+    font-size: 10px;
+    transform: translate(-10px,-9px);
+}
+.inputBox input:valid ~ span{
+    color: rgba(255,255,255,0.25);
+    background-color: #262626;
+    padding: 0 10px;
+    font-size: 10px;
+    transform: translate(-10px,-9px);
+}
