@@ -1,0 +1,142 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+#navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    background-color: #686363;
+    color: white;
+    
+}
+
+.title{
+    color: rgb(21, 169, 172);
+}
+#navbar a{
+    color: white;
+    text-decoration: none;
+}
+#navbar ul{
+    display: flex;
+    flex-direction: row-reverse;
+    list-style: none;
+    align-items: center;
+    
+}
+#navbar ul li a {
+    padding: 0.75rem;
+    margin: 0 0.25rem;
+    
+}
+#navbar ul li a:hover {
+   background-color: rgb(21, 169, 172) ;
+   color: white;
+   border-radius: 5px;
+} 
+/* /////////////////// */
+.l-heading{
+    font-size: 3rem;}
+.pargraph{
+    font-size: 1.5rem;
+    font-weight: bold; }
+.m-3{margin: 3rem;}
+#show{
+    background: #333 url('./new.png') no-repeat center center/cover;
+    height: 100vh;}
+#show .content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(255, 255, 255);
+    height: 100%; }
+.btn{
+    display: inline-block;
+    background: rgb(21, 169, 172);
+    padding: 0.5rem 2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;}
+.btn:hover{
+    color: rgb(21, 169, 172);
+    background: white;
+}
+/* exm */
+
+#section1 .items{
+ display: flex;
+ padding: 1rem;
+}
+.bg-light{
+    background: #f4f4f4;
+    color: #333;
+}
+.conteiner{
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 2rem;
+}
+.m-1{
+    margin: 1rem;
+}
+.text-center{
+    text-align: center;
+}
+.py-1{
+    padding: 1.25rem 0;
+}
+#section1 .items .item{
+    flex: 1;
+    text-align: center;
+    padding: 1rem;
+}
+#section1 .items .item i{
+    background:rgb(21, 169, 172);
+    padding: 1.25rem;
+    border-radius: 20px;
+}
+/* ////////////////// */
+#section2{
+    display: flex;
+}
+#section2 div{
+    flex: 1;
+}
+#section2 .img{
+    background: url('new.png') no-repeat center center/cover;
+}
+.list{
+    margin: 0.50rem;
+    list-style: none;
+}
+.p-2{
+    padding: 2rem;
+}
+#section2 .content h3{
+    text-align: center;
+    color:rgb(21, 169, 172) ;
+    font-size: 1.5rem;
+}
+.list li{
+    text-align: center;
+    padding: 0.5rem 0;
+    font-size: 1rem;
+    font-weight: bold;
+}
+ footer {
+      background-color: #6f6a6a; 
+      color: white;
+      display: flex;
+      justify-content: center; 
+      align-items: center;
+      padding: 15px 50px;
+      font-family: Arial, sans-serif;
+    }
+    .copyright span {
+      color: #00b3ad; 
+      font-weight: bold;
+    }
